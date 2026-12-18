@@ -1,1 +1,0 @@
-{"name":"Local: first","url":"c:\\code\\first.py","tests":[{"id":1797524480932,"input":"1","output":"hello world"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\code\\first.py","group":"local","local":true}
