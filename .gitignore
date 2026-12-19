@@ -16,4 +16,8 @@ Thumbs.db
 # CPH extension test case cache
 .cph/
 
+#codeforces practice questions
 practice/
+
+#local app data
+todo_app/tasks.json
